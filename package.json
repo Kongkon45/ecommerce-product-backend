@@ -4,8 +4,8 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon src/server.js",
-    "start": "node src/server.js"
+    "dev": "node init && nodemon server.js",
+    "start": "node init && node server.js"
   },
   "keywords": [],
   "author": "",
@@ -21,5 +21,3 @@
     "nodemon": "^3.1.14"
   }
 }
-
-
